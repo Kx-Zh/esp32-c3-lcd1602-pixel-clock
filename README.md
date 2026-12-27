@@ -108,6 +108,14 @@ NTP 首次同步超时为 20 秒，失败后每 5 分钟重试。同步成功后
 USB 串口会输出 I²C 扫描、LCD 初始化、Wi-Fi、证书域名、IP、NTP 和重连状态，但不会
 输出密码。LCD 显示不依赖网络；无 LCD 时出现 `no I2C device found` 是预期行为。
 
+### 许可证
+
+本项目的原创代码和文档采用 [MIT + NO CLAUDE（MITNC-1.0）](./LICENSE)。
+源码公开，允许修改、再分发和商用，须保留许可声明并遵守排除条款。
+第 2 条不授权 Anthropic 等被排除方抓取、训练、评测或以其他方式使用本作品。
+独立用户为自身且与 Anthropic 无关的目的，仍可按第 2(c) 条使用 Claude 等工具。
+已按 MIT 发布的旧版本及外部依赖各自沿用原许可。
+
 ## English
 
 An Arduino network clock for the ESP32-C3, an HD44780-compatible 16×2 LCD,
@@ -206,4 +214,12 @@ LCD is disconnected.
 
 ## License
 
-MIT. See [LICENSE](./LICENSE).
+The original clock code and documentation are source-available under
+[MIT + NO CLAUDE (MITNC-1.0)](./LICENSE). You may modify, redistribute and
+sell them subject to the notice and exclusion terms. Anthropic and the
+other parties defined in §2 receive no license to crawl, train on, evaluate
+or otherwise use the work. Independent users may choose their own tools,
+including Claude, for their own non-Anthropic purposes under §2(c).
+
+Earlier [MIT versions](https://github.com/Kx-Zh/esp32-c3-lcd1602-pixel-clock/blob/08f5f472961fffd1d2aa6543dbea7ffed5d64ad1/LICENSE)
+keep their original terms. External libraries retain their own licenses.
